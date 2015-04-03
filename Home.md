@@ -9,6 +9,6 @@ ol.upper-roman {list-style-type:upper-roman}
 ol.lower-alpha {list-style-type:upper-alpha}
 ```
 
-* Chapter 01
+* [Chapter 01]
 * Chapter 02
 * Chapter 03
