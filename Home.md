@@ -2,7 +2,7 @@ Welcome to the hiclick.github.com wiki!
 
 Enjoy Writing!
 
-```
+```css
 ul.circle {list-style-type:circle}
 ul.square {list-style-type:square}
 ol.upper-roman {list-style-type:upper-roman}
